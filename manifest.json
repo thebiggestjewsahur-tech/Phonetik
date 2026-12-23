@@ -1,0 +1,14 @@
+{
+  "name": "Phonetik",
+  "description": "Turns your outgoing Discord messages into phonetic misspellings.",
+  "authors": [
+    {
+      "name": "Phonetik contributors",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_text"
+  }
+}
